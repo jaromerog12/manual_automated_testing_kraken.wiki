@@ -10,4 +10,5 @@
 
 ## Entrega semana 5
 ## Reporte ejecución herramientas Resemble JS y Backstop JS aplicación GHOST
-* [Pros vs Contras Resemble JS vs Backstop JS](Pros-vs-Contras-Puppeteer-vs-kraken)
+* [Pros vs Contras Resemble JS vs Backstop JS](Pros-vs-Contras-Resemble-JS-vs-Backstop-JS)
+
