@@ -7,3 +7,7 @@
 * [Resultado Ejecución Monkey](Resultado-Ejecución-Monkey)
 * [Pros y Contras Monkey y Ripper](Pros-vs-Contras-Ripper-y-Monkey)
 * [Pros vs Contras Puppeteer vs kraken](Pros-vs-Contras-Puppeteer-vs-kraken)
+
+## Entrega semana 5
+## Reporte ejecución herramientas Resemble JS y Backstop JS aplicación GHOST
+* [Pros vs Contras Resemble JS vs Backstop JS](Pros-vs-Contras-Puppeteer-vs-kraken)
