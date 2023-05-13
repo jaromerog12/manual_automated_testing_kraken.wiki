@@ -10,6 +10,6 @@
 
 ## Entrega semana 5
 ## Reporte ejecución herramientas Resemble JS y Backstop JS aplicación GHOST
-* [Descripción herramientas](Descripcion-herramientas)
+* [Descripción herramientas](Descripcion-herramientas-semana-6)
 * [Pros vs Contras Resemble JS vs Backstop JS](Pros-vs-Contras-Resemble-JS-vs-Backstop-JS)
 
