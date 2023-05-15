@@ -1,0 +1,1 @@
+Para acceder al video de la semana 6, porfavor acceda al siguiente link https://uniandes-my.sharepoint.com/:v:/g/personal/k_maldonadod_uniandes_edu_co/EfHoyn0fc6dIjQVJ6WlXl8QBC5xhr5gRguObEbKqaumPxw?e=6OY5YW
