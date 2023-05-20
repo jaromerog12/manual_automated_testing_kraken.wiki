@@ -1,4 +1,4 @@
-**Incidencia 1**
+##Incidencia 1
 
 Componente afectado: Campo de texto para ingresar el nombre completo en el formulario de crear una cuenta.
 
