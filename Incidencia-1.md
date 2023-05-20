@@ -2,7 +2,7 @@
 
 Componente afectado: Campo de texto para ingresar el nombre completo en el formulario de crear una cuenta.
 
-**Comportamiento esperado**
+### **Comportamiento esperado**
 
 Debe visualizar toda la información que se le haya ingresado.
 
