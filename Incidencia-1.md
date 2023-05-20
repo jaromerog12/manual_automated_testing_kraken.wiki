@@ -15,6 +15,7 @@ No presenta los caracteres de forma correcta.
 Pegar bloques de caracteres dentro del campo de texto y cuando lleva un acumulado de aproximadamente 20000, al final se van adicionando espacios en blanco.
 
 **Evidencias**
+
 <img width="451" alt="Captura de Pantalla 2023-05-19 a la(s) 11 22 52 p m" src="https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/ce421bc2-531d-4e0f-8936-5be1d19e5d22">
 
 
