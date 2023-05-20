@@ -12,7 +12,7 @@ No presenta los caracteres de forma correcta.
 
 ## **Pasos a reproducir**
 
-Pegar bloques de caracteres dentro del campo de texto y cuando lleva un acumulado de aproximadamente 20000, al final se van adicionando espacios en blanco.
+Pegar bloques de caracteres dentro del campo de texto y cuando lleva un acumulado de aproximadamente 20000, al final se van adicionando espacios en blanco y llega a un punto donde la info se pierde cuando se selecciona.
 
 ## **Evidencias**
 
