@@ -18,6 +18,6 @@
 
 ## Entrega semana 7
 ## Reporte pruebas generación de datos (apriori, pseudoaleatorio y dinámico)
-* [Herramientas-y-metodologias-generación-de-datos-de-pruebas)
+* [Herramientas y metodologias generacion de datos de pruebas](Herramientas-y-metodologias-generación-de-datos-de-pruebas)
 
 
