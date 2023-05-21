@@ -1,1 +1,30 @@
 ## Ejecutar escenarios
+
+Para correr los tests se ha utilizado ***cypress***.
+
+<pre>Para llevar a cabalidad este manual, se debe tener previamente instalado NodeJS</pre>
+
+1. Instalar la última version estable de cypress a través de nodejs mediante el siguiente comando<pre>npm install cypress --save-dev</pre>
+
+2. Es posible que toque cerrar y volver a abrir la terminal para que detecte el nuevo paquete y por ende el nuevo comando ***cypress**
+
+3. Descargar el [repo](https://github.com/jaromerog12/manual_automated_testing_kraken.git) en la rama ***master***
+
+
+4. 4. Abrir una terminal de comandos, y ejecutar el comando <pre>cypress open</pre> para abrir la consola de cypress
+
+5. Agregar la carpeta cypress desde el repo que se descargó en el paso 3.
+<img width="1792" alt="add_project" src="https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/6c749e3e-bf21-44fe-a787-f1196a2ba757">
+
+6. En el paso siguiente escoger E2E Testing.
+![Captura de Pantalla 2023-05-21 a la(s) 6 44 48 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/4959b258-c839-44d6-932b-6d362dd0ed04)
+
+7. Se escoge el navegador en el cual se crrerán las pruebas
+![Captura de Pantalla 2023-05-21 a la(s) 6 46 37 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/e9fd8e8c-dca3-4cf7-8d83-28c0d64e7e22)
+
+8. En el dashboard de cypress, en el menú vertical izquierdo escoger  la opción ***Specs*** y en la parte derecha mostrará el listado de archivos con las pruebas.
+<img width="1780" alt="Captura de Pantalla 2023-05-21 a la(s) 6 48 29 p m" src="https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/edbd6077-8c74-4d69-a183-b239fd4f4869">
+
+9. Presionar click sobre el archivo que desea ejecutar y se abrirá un nuevo apartado del dashboard donde se mostrará el archivo de pruebas en ejecución.
+<img width="729" alt="Captura de Pantalla 2023-05-21 a la(s) 6 55 45 p m" src="https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/19d6e41c-4773-4902-aac1-86464e1b9f41">
+
