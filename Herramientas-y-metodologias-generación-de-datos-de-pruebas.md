@@ -4,8 +4,8 @@ La practica de realizar pruebas de generación de datos de manera aleatoria, es 
 
 * **Generación de pool de datos apriori:** La generación de data pools apriori se refiere a la creación de conjuntos de datos predefinidos que representan diferentes escenarios y situaciones que pueden ocurrir en el uso real de la aplicación. Estos conjuntos de datos se crean antes de realizar las pruebas y se seleccionan cuidadosamente para cubrir una amplia gama de casos de uso y condiciones.
 
-* **Generación de pool de datos pseudoaleatorios: ** la generación pseudoaleatoria de data pools implica utilizar técnicas para crear conjuntos de datos de forma automática y aleatoria, siguiendo ciertas reglas o patrones predefinidos, estos datos no son generados por cada test, a pesar de que tampoco se generan antes de realizar las pruebas, tampoco se generan por cada test, se generan en una fase intermedia. 
+* **Generación de pool de datos pseudoaleatorios:** la generación pseudoaleatoria de data pools implica utilizar técnicas para crear conjuntos de datos de forma automática y aleatoria, siguiendo ciertas reglas o patrones predefinidos, estos datos no son generados por cada test, a pesar de que tampoco se generan antes de realizar las pruebas, tampoco se generan por cada test, se generan en una fase intermedia. 
 
-* **Generación de pool de datos pseudoaleatorios: ** la generacion de datos aleatoria consiste en generar datos aleatorios por cada prueba ejecutada, estos datos deben ser creados de manera que cumplan con posibles escenarios reales
+* **Generación de pool de datos pseudoaleatorios:** la generacion de datos aleatoria consiste en generar datos aleatorios por cada prueba ejecutada, estos datos deben ser creados de manera que cumplan con posibles escenarios reales
 
  
