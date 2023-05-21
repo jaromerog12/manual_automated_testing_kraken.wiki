@@ -16,3 +16,8 @@
 * [Pros vs Contras Resemble JS vs Backstop JS](Pros-vs-Contras-Resemble-JS-vs-Backstop-JS)
 * [Video](Video-Semana-6)
 
+## Entrega semana 7
+## Reporte pruebas generación de datos (apriori, pseudoaleatorio y dinámico)
+* [Descripción metodolgia y herramientas]
+
+
