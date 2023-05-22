@@ -29,7 +29,7 @@ Para correr los tests se ha utilizado ***cypress***.
 6. En el paso siguiente escoger E2E Testing.
 ![Captura de Pantalla 2023-05-21 a la(s) 6 44 48 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/4959b258-c839-44d6-932b-6d362dd0ed04)
 
-7. Se escoge el navegador en el cual se crrerán las pruebas
+7. Se escoge el navegador en el cual se crrerán las pruebas (se recomienda Electron y si tiene disponible Chronium)
 ![Captura de Pantalla 2023-05-21 a la(s) 6 46 37 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/e9fd8e8c-dca3-4cf7-8d83-28c0d64e7e22)
 
 8. En el dashboard de cypress, en el menú vertical izquierdo escoger  la opción ***Specs*** y en la parte derecha mostrará el listado de archivos con las pruebas.
