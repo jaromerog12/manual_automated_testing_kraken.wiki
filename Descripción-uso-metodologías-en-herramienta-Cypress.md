@@ -4,3 +4,6 @@ Para poder realizar unas preubas de generación de datos de manera efectiva, hem
 
 * Herramienta base
    * Cypress
+* Herramientas complementarias
+   * Mockaroo: generación de datos pseudoaleatorios y apriori
+   * Faker: generación de datos aleatorios
