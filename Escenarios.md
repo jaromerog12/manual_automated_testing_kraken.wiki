@@ -14,7 +14,7 @@
    </td>
    <td>Ingresar 73 caracteres  y al resto de campos valores que permitan crear un usuario
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida usuario y contraseña incorrecto, y como los caracteres no sobrepasan el límite del campo, se valida la clase de error no se le haya agregado a este
    </td>
@@ -24,7 +24,7 @@
    </td>
    <td>Ingresar 74 caracteres  y al resto de campos valores que permitan crear un usuario
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida usuario y contraseña incorrecto, y como los caracteres no sobrepasan el límite del campo, se valida la clase de error no se le haya agregado a este
    </td>
@@ -34,7 +34,7 @@
    </td>
    <td>Ingresar 75 caracteres  y al resto de campos valores que permitan crear un usuario
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida usuario y contraseña incorrecto, y como los caracteres sobrepasan el límite del campo, se valida la clase de error que se le agrega a este
    </td>
@@ -55,7 +55,7 @@
    </td>
    <td>Ingresar 499 caracteres  y al resto de campos valores que permitan crear un tag
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -65,7 +65,7 @@
    </td>
    <td>Ingresar 500 caracteres  y al resto de campos valores que permitan crear un tag
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -75,7 +75,7 @@
    </td>
    <td>Ingresar 501 caracteres  y al resto de campos valores que permitan crear un tag
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase error
    </td>
@@ -94,7 +94,7 @@
    </td>
    <td>Ingresar 69 caracteres  y al resto de campos valores que permitan actualizar la meta data
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -104,7 +104,7 @@
    </td>
    <td>Ingresar 70 caracteres  y al resto de campos valores que permitan actualizar la meta data
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -114,7 +114,7 @@
    </td>
    <td>Ingresar 71 caracteres  y al resto de campos valores que permitan actualizar la meta data
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css error
    </td>
@@ -133,7 +133,7 @@
    </td>
    <td>Ingresar 155 caracteres  y al resto de campos valores que permitan actualizar la meta data
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -143,7 +143,7 @@
    </td>
    <td>Ingresar 156 caracteres  y al resto de campos valores que permitan actualizar la meta data
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -153,7 +153,7 @@
    </td>
    <td>Ingresar 157 caracteres  y al resto de campos valores que permitan actualizar la meta data
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css error
    </td>
@@ -172,7 +172,7 @@
    </td>
    <td>Ingresar url con formato incorrecto
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css de error
    </td>
@@ -182,7 +182,7 @@
    </td>
    <td>Ingresar url con formato correcto
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se pueda actualizar la metadata
    </td>
@@ -201,7 +201,7 @@
    </td>
    <td>Ingresar 69 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -211,7 +211,7 @@
    </td>
    <td>Ingresar 70 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -221,7 +221,7 @@
    </td>
    <td>Ingresar 71 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css error
    </td>
@@ -240,7 +240,7 @@
    </td>
    <td>Ingresar 155 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -250,7 +250,7 @@
    </td>
    <td>Ingresar 156 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -260,7 +260,7 @@
    </td>
    <td>Ingresar 157 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css error
    </td>
@@ -279,7 +279,7 @@
    </td>
    <td>Ingresar 69 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -289,7 +289,7 @@
    </td>
    <td>Ingresar 70 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -299,7 +299,7 @@
    </td>
    <td>Ingresar 71 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css error
    </td>
@@ -318,7 +318,7 @@
    </td>
    <td>Ingresar 155 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -328,7 +328,7 @@
    </td>
    <td>Ingresar 156 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -338,7 +338,7 @@
    </td>
    <td>Ingresar 157 caracteres  y al resto de campos valores que permitan actualizar la información de la red social twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css error
    </td>
@@ -359,7 +359,7 @@
    </td>
    <td>Ingresar 155 caracteres  y al resto de campos valores que permitan actualizar la información de la metadata
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -369,7 +369,7 @@
    </td>
    <td>Ingresar 156 caracteres  y al resto de campos valores que permitan actualizar la información de la metadata
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -379,7 +379,7 @@
    </td>
    <td>Ingresar 157 caracteres  y al resto de campos valores que permitan actualizar la información de la metadata
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css error
    </td>
@@ -398,7 +398,7 @@
    </td>
    <td>Ingresar 155 caracteres  y al resto de campos valores que permitan actualizar la información de la metadata
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -408,7 +408,7 @@
    </td>
    <td>Ingresar 156 caracteres  y al resto de campos valores que permitan actualizar la información de la metadata
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que el tag se pueda crear el tag
    </td>
@@ -418,7 +418,7 @@
    </td>
    <td>Ingresar 157 caracteres  y al resto de campos valores que permitan actualizar la información de la metadata
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida que se asigne una clase css error
    </td>
@@ -437,7 +437,7 @@
    </td>
    <td>Ingresar caracteres aleatorios a la url de twitter
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida la url construida
    </td>
@@ -447,7 +447,7 @@
    </td>
    <td>Ingresar caracteres aleatorios a la url de facebook
    </td>
-   <td>Dinámico
+   <td>Aleatorio
    </td>
    <td>Se valida la url construida
    </td>
@@ -587,7 +587,7 @@ Conversion notes:
    </td>
    <td>Crear post con sección “Twitter”, dentro de  “setting”
    </td>
-   <td>A priori
+   <td>Apriori
    </td>
    <td>El post se publica exitosamente y se puede evidenciar en la lista de post
    </td>
@@ -765,7 +765,7 @@ Conversion notes:
    </td>
    <td>Crear page con sección “Twitter”, dentro de  “setting”
    </td>
-   <td>A priori
+   <td>Apriori
    </td>
    <td>El page se publica exitosamente y se puede evidenciar en la lista de page
    </td>
