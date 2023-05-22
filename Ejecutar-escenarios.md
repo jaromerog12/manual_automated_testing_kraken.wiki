@@ -12,6 +12,7 @@ Para correr los tests se ha utilizado ***cypress***.
 3. Descargar el [repo](https://github.com/jaromerog12/manual_automated_testing_kraken.git) en la rama ***master***
 
 4. Ubicarse en el directorio ***cypress*** y ejecutar el comando <code>npm install</code>
+
 ![Captura de Pantalla 2023-05-21 a la(s) 7 02 11 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/452facbc-bb64-4b9c-b318-7618af7fec06)
 
 4. Abrir una terminal de comandos, y abrir la consola de cypress mediante el comando <pre>cypress open</pre>
