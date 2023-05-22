@@ -85,6 +85,26 @@ en la aplicación, generar data paools pseudoaleatorios
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/fe702404-e70f-4782-9d86-c2a670e880c0)
 
+# Descripcion pasos generación de data pool pseudoaleatorio
+
+1. Seguir los pasos de creación y configuración de Mockaroo mencionados anteriormente de acuerdo a la necesidad de mis pruebas 
+
+2. En nuestro folder support/ archivo **Commands.js** creamos unas función global para consumir nuestra API, interpretar el resultado y guardarlo en un archivo .json
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/ade56cc7-1554-4084-99a5-7d50bb87bddf)
+
+3. Revisamos nuestro folder /fixtures/data-pool-pseudoaleatorio con los archivos pseudoaleatorios creados
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/f495a3ff-0fac-4714-ba67-12f936b295a7)
+
+4. En nuestros test, en el metodo before (metodo que se ejecuta cada vez que se da inicio a ejecutar las pruebas), llamamos a esta funcion para que genere los data pools pseudoaleatorios
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/84128123-a6e7-45eb-8891-e03d3132d899)
+
+5. En nuestro test a través de una función javascript leemos el data pool pseudo aletario, interpretamos sus datos y los insertamos en nuestros componentes web a probar 
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/da1622e0-d69d-43df-a9f0-ab112fadd941)
+
 
 
 
