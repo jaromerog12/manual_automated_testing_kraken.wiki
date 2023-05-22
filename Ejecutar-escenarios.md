@@ -15,7 +15,7 @@ Para correr los tests se ha utilizado ***cypress***.
 
 ![Captura de Pantalla 2023-05-21 a la(s) 7 02 11 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/452facbc-bb64-4b9c-b318-7618af7fec06)
 
-4. Abrir una terminal de comandos, y abrir la consola de cypress mediante el comando <pre>cypress open</pre>
+4. Abrir una terminal de comandos, y ejecutar el siguiente comando para abrir una consola de cypress <pre>cypress open</pre>
 
 5. Agregar la carpeta cypress desde el repo que se descargó en el paso 3.
 <img width="1792" alt="add_project" src="https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/6c749e3e-bf21-44fe-a787-f1196a2ba757">
