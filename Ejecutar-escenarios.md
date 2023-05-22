@@ -21,6 +21,10 @@ Para correr los tests se ha utilizado ***cypress***.
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/384328ea-bdd9-4838-ad59-922d91bfb6a5)
 
+7. En la ruta fixture abrir el archivo page-object.json y en la sección **sign_in** reemplazar en **username**y **password** con el usuario y contraseña que habitualmente use en la aplicación **ghost version 3.41.1**
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/384328ea-bdd9-4838-ad59-922d91bfb6a5)
+
 4. Abrir una terminal de comandos, y ejecutar el siguiente comando para abrir una consola de cypress <pre>cypress open</pre> si no abre, ubicarse en el directorio ***cypress*** y ejecutar el comando <pre>npx cypress open</pre>
 
 5. Agregar la carpeta cypress desde el repo que se descargó en el paso 3. (Paso no aplica, si se ejecuta **npx cypress open** desde el directorio ***cypress***)
