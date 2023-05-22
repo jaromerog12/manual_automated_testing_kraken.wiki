@@ -105,7 +105,18 @@ en la aplicación, generar data paools pseudoaleatorios
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/da1622e0-d69d-43df-a9f0-ab112fadd941)
 
+# Descripcion pasos generación aleatorio
 
+1. Importamos la libreria faker en nuestro proyecto mediante el comando npm i @faker-js/faker
+
+2. Importamos la libreria en nuestro test especifico
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/60abc436-3a85-48d1-828c-f15f43572fb2)
+
+3. Usamos las funciones que nos provee facker
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/2008ed1a-bbaa-41c6-ada9-0bcbbd3b0c61)
+ 
 
 
 
