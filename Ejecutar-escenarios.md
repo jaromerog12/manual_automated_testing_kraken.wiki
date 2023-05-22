@@ -44,7 +44,7 @@ Para correr los tests se ha utilizado ***cypress***.
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/384328ea-bdd9-4838-ad59-922d91bfb6a5)
 
-7. En la ruta fixture abrir el archivo page-object.json y en la sección **sign_in** reemplazar en **username**y **password** con el usuario y contraseña que habitualmente use en la aplicación **ghost version 3.41.1**
+7. En la ruta fixture abrir el archivo page-object.json y en la sección **sign_in** reemplazar en **username**y **password** con el usuario y contraseña que habitualmente use en la aplicación, ya sea el creado en los pasos iniciales, o si ya tenia otro creado **ghost version 3.41.1**
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/384328ea-bdd9-4838-ad59-922d91bfb6a5)
 
