@@ -15,6 +15,12 @@ Para correr los tests se ha utilizado ***cypress***.
 
 ![Captura de Pantalla 2023-05-21 a la(s) 7 02 11 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/452facbc-bb64-4b9c-b318-7618af7fec06)
 
+5. Pararse en la ruta scripts/ y ejecutar el comando **node data-pool-apriori.js** para generar los data pool apriori
+
+6. Revisar folder fixtures/data-pool-apriori y ver que se crearon los data pool correspondientes 
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/384328ea-bdd9-4838-ad59-922d91bfb6a5)
+
 4. Abrir una terminal de comandos, y ejecutar el siguiente comando para abrir una consola de cypress <pre>cypress open</pre>
 
 5. Agregar la carpeta cypress desde el repo que se descargó en el paso 3.
