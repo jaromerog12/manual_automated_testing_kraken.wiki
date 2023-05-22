@@ -34,7 +34,8 @@ Para poder realizar unas preubas de generación de datos de manera efectiva, hem
 * Command: folder el cual contiene funcionalidades genéricas programadas por el desarrollador las cuales se ejecutan a nivel de comandos, como loguearse  
 en la aplicación, generar data paools pseudoaleatorios 
 
-# Descripcion pasos generación de data pool apriori
+# Descripcion pasos configuración Mockaroo para generación de Data Pools 
+
 
 1. Ingresamos y nos registramos en el sitio web Mockarro https://mockaroo.com/
 
@@ -60,21 +61,25 @@ en la aplicación, generar data paools pseudoaleatorios
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/f13d3432-1040-4333-b81e-d48c205edc0f)
 
-8. Creamos un folder llamado scripts, internamente creamos un archivo .js llamado data-pool-apriori
+# Descripcion pasos generación de data pool apriori
+
+1. Seguir los pasos de creación y configuración de Mockaroo mencionados anteriormente de acuerdo a la necesidad de mis pruebas 
+
+2. Creamos un folder llamado scripts, internamente creamos un archivo .js llamado data-pool-apriori
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/6c06fb0d-62ca-4ac5-a540-13def262b742)
 
-9. Internamente con ayuda de la libreria **axios** creamos una función que llame via REST a nuestra API y guarde la respuesta en un archivo .json
+3. Internamente con ayuda de la libreria **axios** creamos una función que llame via REST a nuestra API y guarde la respuesta en un archivo .json
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/344ee731-85c4-4c32-98ac-61e3f486aa89)
 
-10. Ejecutamos el comando node data-pool-apriori antes de ejecutar las pruebas 
+4. Ejecutamos el comando node data-pool-apriori antes de ejecutar las pruebas 
 
-11. Revisamos el folder fixtures/data-pool-apriori para visualizar los data pool generados
+5. Revisamos el folder fixtures/data-pool-apriori para visualizar los data pool generados
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/8bab4d6e-1d6c-4aae-99ba-68fbe0844568)
 
-12. En nuestro test a través de una función javascript leemos el data pool apriori, interpretamos sus datos y los insertamos en nuestros componentes web a probar 
+6. En nuestro test a través de una función javascript leemos el data pool apriori, interpretamos sus datos y los insertamos en nuestros componentes web a probar 
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/1209cc7b-e56b-4d37-a615-591d6a0f7e06)
 
