@@ -8,7 +8,7 @@ Para poder realizar unas preubas de generación de datos de manera efectiva, hem
    * Mockaroo: generación de datos pseudoaleatorios y apriori
    * Faker: generación de datos aleatorios
 
-Descripcion pasos construccion del proyecto
+# Descripcion pasos construccion del proyecto
 
 1. Hemos creado un proyecto usando la libreria Cypress para ejecución de preubas tipo e2e (End to end), la cual contiene la siguiente estructura
 
@@ -34,7 +34,7 @@ Descripcion pasos construccion del proyecto
 * Command: folder el cual contiene funcionalidades genéricas programadas por el desarrollador las cuales se ejecutan a nivel de comandos, como loguearse  
 en la aplicación, generar data paools pseudoaleatorios 
 
-Descripcion pasos generación de data pool apriori
+# Descripcion pasos generación de data pool apriori
 
 1. Ingresamos y nos registramos en el sitio web Mockarro https://mockaroo.com/
 
