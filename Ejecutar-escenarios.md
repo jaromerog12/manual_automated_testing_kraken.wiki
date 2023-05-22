@@ -1,3 +1,7 @@
+## Version a probar 
+
+Ghost 3.41.1 puerto 2368
+
 ## Ejecutar escenarios
 
 Para correr los tests se ha utilizado ***cypress***.
