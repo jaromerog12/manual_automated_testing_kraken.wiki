@@ -25,20 +25,22 @@ Para correr los tests se ha utilizado ***cypress***.
 
 ![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/384328ea-bdd9-4838-ad59-922d91bfb6a5)
 
-4. Abrir una terminal de comandos, y ejecutar el siguiente comando para abrir una consola de cypress <pre>cypress open</pre> si no abre, ubicarse en el directorio ***cypress*** y ejecutar el comando <pre>npx cypress open</pre>
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/150bbd41-61bb-456f-b770-fb38745281b5)
 
-5. Agregar la carpeta cypress desde el repo que se descargó en el paso 3. (Paso no aplica, si se ejecuta **npx cypress open** desde el directorio ***cypress***)
+8. Abrir una terminal de comandos, y ejecutar el siguiente comando para abrir una consola de cypress <pre>cypress open</pre> si no abre, ubicarse en el directorio ***cypress*** y ejecutar el comando <pre>npx cypress open</pre>
+
+9. Agregar la carpeta cypress desde el repo que se descargó en el paso 3. (Paso no aplica, si se ejecuta **npx cypress open** desde el directorio ***cypress***)
 <img width="1792" alt="add_project" src="https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/6c749e3e-bf21-44fe-a787-f1196a2ba757">
 
-6. En el paso siguiente escoger E2E Testing.
+10. En el paso siguiente escoger E2E Testing.
 ![Captura de Pantalla 2023-05-21 a la(s) 6 44 48 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/4959b258-c839-44d6-932b-6d362dd0ed04)
 
-7. Se escoge el navegador en el cual se crrerán las pruebas (se recomienda Electron y si tiene disponible Chronium)
+11. Se escoge el navegador en el cual se crrerán las pruebas (se recomienda Electron y si tiene disponible Chronium)
 ![Captura de Pantalla 2023-05-21 a la(s) 6 46 37 p m](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/e9fd8e8c-dca3-4cf7-8d83-28c0d64e7e22)
 
-8. En el dashboard de cypress, en el menú vertical izquierdo escoger  la opción ***Specs*** y en la parte derecha mostrará el listado de archivos con las pruebas.
+12. En el dashboard de cypress, en el menú vertical izquierdo escoger  la opción ***Specs*** y en la parte derecha mostrará el listado de archivos con las pruebas.
 <img width="1780" alt="Captura de Pantalla 2023-05-21 a la(s) 6 48 29 p m" src="https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/edbd6077-8c74-4d69-a183-b239fd4f4869">
 
-9. Presionar click sobre el archivo que desea ejecutar y se abrirá un nuevo apartado del dashboard donde se mostrará el archivo de pruebas en ejecución.
+13. Presionar click sobre el archivo que desea ejecutar y se abrirá un nuevo apartado del dashboard donde se mostrará el archivo de pruebas en ejecución.
 <img width="729" alt="Captura de Pantalla 2023-05-21 a la(s) 6 55 45 p m" src="https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123956457/19d6e41c-4773-4902-aac1-86464e1b9f41">
 
