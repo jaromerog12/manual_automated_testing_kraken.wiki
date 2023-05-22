@@ -476,6 +476,7 @@ Conversion notes:
 * Tables are currently converted to HTML tables.
 ----->
 
+**Post**
 
 * Creacion de post
 
@@ -653,6 +654,7 @@ Conversion notes:
   </tr>
 </table>
 
+**Pages**
 
 * Creacion de pages
 
@@ -830,6 +832,7 @@ Conversion notes:
   </tr>
 </table>
 
+**Staff**
 
 * Edición campo staff
 
