@@ -454,3 +454,517 @@
   </tr>
 </table>
 
+<!-----
+
+Yay, no errors, warnings, or alerts!
+
+Conversion time: 0.844 seconds.
+
+
+Using this Markdown file:
+
+1. Paste this output into your source file.
+2. See the notes and action items below regarding this conversion run.
+3. Check the rendered output (headings, lists, code blocks, tables) for proper
+   formatting and use a linkchecker before you publish this page.
+
+Conversion notes:
+
+* Docs to Markdown version 1.0β34
+* Sun May 21 2023 19:14:31 GMT-0700 (PDT)
+* Source doc: Documento sin título
+* Tables are currently converted to HTML tables.
+----->
+
+
+* Creacion de post
+
+
+<table>
+  <tr>
+   <td>35
+   </td>
+   <td>Creación de post exitosa
+   </td>
+   <td>Apriori
+   </td>
+   <td>El post se crea exitosamente y se puede evidenciar en la lista de post
+   </td>
+  </tr>
+  <tr>
+   <td>36
+   </td>
+   <td>Creación de post sin contenido
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post se publica exitosamente y se puede evidenciar en la lista de post
+   </td>
+  </tr>
+  <tr>
+   <td>37
+   </td>
+   <td>Crear post con seccion “setting”
+   </td>
+   <td>Apriori
+   </td>
+   <td>El post se publica exitosamente y se puede evidenciar en la lista de post
+   </td>
+  </tr>
+  <tr>
+   <td>38
+   </td>
+   <td>Crear post sobrepasando el tamaño permitido del título, no genera mensaje de alerta
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, sin embargo, la aplicación no notifica que se ha sobrepasado el límite, simplemente no habilita la opción de publicar
+   </td>
+  </tr>
+  <tr>
+   <td>39
+   </td>
+   <td>Crear post sobrepasando el tamaño permitido del título, genera mensaje de alerta
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, sin embargo, la aplicación en este caso habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>40
+   </td>
+   <td>Crear post sobrepasando el tamaño permitido campo “except” de la opción settings 
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa que el campo except sobrepaso el límite permitido y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>41
+   </td>
+   <td>Crear post con sección “Metadata”, dentro de  “setting”
+   </td>
+   <td>Apriori
+   </td>
+   <td>El post se publica exitosamente y se puede evidenciar en la lista de post
+   </td>
+  </tr>
+  <tr>
+   <td>42
+   </td>
+   <td>Crear post con sección “Metadata”, url invalida
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa que el campo url tiene un url invalida y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>43
+   </td>
+   <td>Crear post con sección “Metadata”, titulo sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa que el campo meta-ttile ha sobrepasado los limites y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>44
+   </td>
+   <td>Crear post con sección “Metadata”, descripción sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa que el campo meta-description ha sobrepasado los limites y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>45
+   </td>
+   <td>Crear post con sección “Twitter”, dentro de  “setting”
+   </td>
+   <td>A priori
+   </td>
+   <td>El post se publica exitosamente y se puede evidenciar en la lista de post
+   </td>
+  </tr>
+  <tr>
+   <td>46
+   </td>
+   <td>Crear post con sección “Twitter”, titulo sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa que el campo twitter-ttile ha sobrepasado los límites y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>47
+   </td>
+   <td>Crear post con sección “Twitter”, descripción sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa que el campo twitter-description ha sobrepasado los límites y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>48
+   </td>
+   <td>Crear post con sección “Facebook”, dentro de  “setting”
+   </td>
+   <td>Apriori
+   </td>
+   <td>El post se publica exitosamente y se puede evidenciar en la lista de post
+   </td>
+  </tr>
+  <tr>
+   <td>49
+   </td>
+   <td>Crear post con sección “Facebook”, titulo sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa que el campo acebook-ttile ha sobrepasado los límites y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>50
+   </td>
+   <td>Crear post con sección “Facebook”, descripción sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El post no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el post, la aplicación informa que el campo facebook-description ha sobrepasado los límites y no permite crear el post, el post no se evidencia en la lista de post creados
+   </td>
+  </tr>
+  <tr>
+   <td>52
+   </td>
+   <td>Crear post con sección “Code injection”, dentro de  “setting”
+   </td>
+   <td>Apriori
+   </td>
+   <td>El post se publica exitosamente y se puede evidenciar en la lista de post
+   </td>
+  </tr>
+</table>
+
+
+* Creacion de pages
+
+
+<table>
+  <tr>
+   <td>53
+   </td>
+   <td>Creación de page exitosa
+   </td>
+   <td>Apriori
+   </td>
+   <td>El page se crea exitosamente y se puede evidenciar en la lista de page
+   </td>
+  </tr>
+  <tr>
+   <td>54
+   </td>
+   <td>Creación de page sin contenido
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page se publica exitosamente y se puede evidenciar en la lista de page
+   </td>
+  </tr>
+  <tr>
+   <td>55
+   </td>
+   <td>Crear page con seccion “setting”
+   </td>
+   <td>Apriori
+   </td>
+   <td>El page se publica exitosamente y se puede evidenciar en la lista de page
+   </td>
+  </tr>
+  <tr>
+   <td>56
+   </td>
+   <td>Crear page sobrepasando el tamaño permitido del título, no genera mensaje de alerta
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, sin embargo, la aplicación no notifica que se ha sobrepasado el límite, simplemente no habilita la opción de publicar
+   </td>
+  </tr>
+  <tr>
+   <td>57
+   </td>
+   <td>Crear page sobrepasando el tamaño permitido del título, genera mensaje de alerta
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, sin embargo, la aplicación en este caso habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>58
+   </td>
+   <td>Crear page sobrepasando el tamaño permitido campo “except” de la opción settings 
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa que el campo except sobrepaso el límite permitido y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>59
+   </td>
+   <td>Crear page con sección “Metadata”, dentro de  “setting”
+   </td>
+   <td>Apriori
+   </td>
+   <td>El page se publica exitosamente y se puede evidenciar en la lista de page
+   </td>
+  </tr>
+  <tr>
+   <td>60
+   </td>
+   <td>Crear page con sección “Metadata”, url invalida
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa que el campo url tiene un url invalida y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>61
+   </td>
+   <td>Crear page con sección “Metadata”, titulo sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa que el campo meta-ttile ha sobrepasado los limites y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>62
+   </td>
+   <td>Crear page con sección “Metadata”, descripción sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa que el campo meta-description ha sobrepasado los limites y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>63
+   </td>
+   <td>Crear page con sección “Twitter”, dentro de  “setting”
+   </td>
+   <td>A priori
+   </td>
+   <td>El page se publica exitosamente y se puede evidenciar en la lista de page
+   </td>
+  </tr>
+  <tr>
+   <td>64
+   </td>
+   <td>Crear page con sección “Twitter”, titulo sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa que el campo twitter-ttile ha sobrepasado los límites y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>65
+   </td>
+   <td>Crear page con sección “Twitter”, descripción sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa que el campo twitter-description ha sobrepasado los límites y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>66
+   </td>
+   <td>Crear page con sección “Facebook”, dentro de  “setting”
+   </td>
+   <td>Apriori
+   </td>
+   <td>El page se publica exitosamente y se puede evidenciar en la lista de page
+   </td>
+  </tr>
+  <tr>
+   <td>67
+   </td>
+   <td>Crear page con sección “Facebook”, titulo sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa que el campo Facebook-ttile ha sobrepasado los límites y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>68
+   </td>
+   <td>Crear page con sección “Facebook”, descripción sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El page no se publica, la aplicación habilita la opción de publicar, cuando se intenta publicar el page, la aplicación informa que el campo facebook-description ha sobrepasado los límites y no permite crear el page, el page no se evidencia en la lista de page creados
+   </td>
+  </tr>
+  <tr>
+   <td>69
+   </td>
+   <td>Crear page con sección “Code injection”, dentro de  “setting”
+   </td>
+   <td>Apriori
+   </td>
+   <td>El page se publica exitosamente y se puede evidenciar en la lista de page
+   </td>
+  </tr>
+</table>
+
+
+* Edición campo staff
+
+
+<table>
+  <tr>
+   <td>70
+   </td>
+   <td>Edicion nombre completo miembro owner del staff
+   </td>
+   <td>Pseudoaleatorio
+   </td>
+   <td>El estado del boton cambia a Saved y se evidencia el nuevo nombre 
+   </td>
+  </tr>
+  <tr>
+   <td>71
+   </td>
+   <td>Edicion nombre completo miembro owner del staff, sobrepasa el limite
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El estado cambia a Retry y se evidencia el nombre anterior
+   </td>
+  </tr>
+  <tr>
+   <td>72
+   </td>
+   <td>Edicion email invalido miembro owner del staff
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El estado cambia a Retry y se evidencia el nombre anterior
+   </td>
+  </tr>
+  <tr>
+   <td>73
+   </td>
+   <td>Edicion locación miembro owner del staff
+   </td>
+   <td>Pseudoaleatorio
+   </td>
+   <td>El estado del boton cambia a Saved y se evidencia la nueva locación
+   </td>
+  </tr>
+  <tr>
+   <td>74
+   </td>
+   <td>Edicion locación miembro owner del staff, sobrepasa tamaño locación
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El estado del boton cambia a Retry y se evidencia la anterior locación
+   </td>
+  </tr>
+  <tr>
+   <td>75
+   </td>
+   <td>Edición webside miembro owner del staff
+   </td>
+   <td>Pseudoaleatorio
+   </td>
+   <td>El estado del boton cambia a Saved y se evidencia el nuevo webside
+   </td>
+  </tr>
+  <tr>
+   <td>76
+   </td>
+   <td>Edición webside sobrepasa tamaño, miembro owner del staff
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El estado del boton cambia a Retry y se evidencia el anterior webside
+   </td>
+  </tr>
+  <tr>
+   <td>77
+   </td>
+   <td>Edición Facebook url miembro owner del staff
+   </td>
+   <td>Pseudoaleatorio
+   </td>
+   <td>El estado del boton cambia a Saved y se evidencia la nueva url de facebook
+   </td>
+  </tr>
+  <tr>
+   <td>78
+   </td>
+   <td>Edición Facebook url invalido caracteres especiales, miembro owner del staff
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El estado del boton cambia a Retry y se evidencia el anterior Facebook url
+   </td>
+  </tr>
+  <tr>
+   <td>79
+   </td>
+   <td>Edición Twitter, miembro owner del staff
+   </td>
+   <td>Pseudoaleatorio
+   </td>
+   <td>El estado del boton cambia a Saved y se evidencia la nueva url de Twitter
+   </td>
+  </tr>
+  <tr>
+   <td>80
+   </td>
+   <td>Edición Twitter url invalido caracteres especiales, miembro owner del staff
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El estado del boton cambia a Retry y se evidencia el anterior Twitter url
+   </td>
+  </tr>
+  <tr>
+   <td>81
+   </td>
+   <td>Edición Bio, miembro owner del staff
+   </td>
+   <td>Pseudoaleatorio
+   </td>
+   <td>El estado del boton cambia a Saved y se evidencia la nueva Bio
+   </td>
+  </tr>
+  <tr>
+   <td>82
+   </td>
+   <td>Edición Bio, sobrepasa el limite miembro owner del staff
+   </td>
+   <td>Aleatorio
+   </td>
+   <td>El estado del boton cambia a Retry y se evidencia el anterior Bio
+   </td>
+  </tr>
+</table>
+
+
