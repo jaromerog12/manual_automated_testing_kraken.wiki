@@ -970,4 +970,148 @@ Conversion notes:
   </tr>
 </table>
 
+**Perfil**
 
+
+
+* Campo nombre
+
+<table>
+  <tr>
+   <td>
+83
+   </td>
+   <td>Ingresar 100 caracteres al campo
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que exista clase css de error en el elemento
+   </td>
+  </tr>
+  <tr>
+   <td>84
+   </td>
+   <td>Ingresar 3 caracteres al campo
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que no exista clase css de error en el elemento
+   </td>
+  </tr>
+</table>
+
+
+
+
+* Campo email
+
+<table>
+  <tr>
+   <td>
+85
+   </td>
+   <td>Formato de email inválido
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que exista clase css de error en el elemento
+   </td>
+  </tr>
+  <tr>
+   <td>86
+   </td>
+   <td>Formato de email válido
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que no exista clase css de error en el elemento
+   </td>
+  </tr>
+</table>
+
+
+
+
+* Campo web
+
+<table>
+  <tr>
+   <td>
+87
+   </td>
+   <td>Formato de url válido
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que exista clase css de error en el elemento
+   </td>
+  </tr>
+  <tr>
+   <td>88
+   </td>
+   <td>Formato de url inválido
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que exista clase css de error en el elemento
+   </td>
+  </tr>
+</table>
+
+
+
+
+* Campo ubicación
+
+<table>
+  <tr>
+   <td>
+89
+   </td>
+   <td>Agregar ubicación válida
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que exista clase css de error en el elemento
+   </td>
+  </tr>
+  <tr>
+   <td>90
+   </td>
+   <td>Agregar ubicación inválida
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que exista clase css de error en el elemento
+   </td>
+  </tr>
+</table>
+
+
+
+
+* Campo biografía
+
+<table>
+  <tr>
+   <td>
+91
+   </td>
+   <td>Ingresar 201 caracteres 
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que exista clase css de error en el elemento
+   </td>
+  </tr>
+  <tr>
+   <td>92
+   </td>
+   <td>Ingresar 199 caracteres 
+   </td>
+   <td>Dinámico
+   </td>
+   <td>Se valida que exista clase css de error en el elemento
+   </td>
+  </tr>
+</table>
