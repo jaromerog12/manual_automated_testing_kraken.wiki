@@ -26,5 +26,6 @@
 * [Introduccion](Introduccion)
 * [Documentación entrega](Documentacion)
 * [Video](Video)
+* Retrospectiva DAKI
 
 
