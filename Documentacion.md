@@ -1,3 +1,3 @@
 * Documento estrategia definitiva de pruebas: [estrategia-pruebas propuesta definitiva.docx](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/Ee-FdkntIt5IsrB_qwjaVOIBoORh7wZ-75B4Pp61AVZRjQ?e=i1C4ri)
 
-* Inventario de pruebas manuales: [inventario-pruebas-exploratorias (1).xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/k_maldonadod_uniandes_edu_co/EaN6sHYaV59IuMz-vMQ7QHIBKBwJ-O9mz6Qc-tDrdTjC7w?e=nERNna) 
+* Inventario de pruebas manuales: [inventario-pruebas-exploratorias (1).xlsx](https://uniandes-my.sharepoint.com/:x:/g/personal/k_maldonadod_uniandes_edu_co/EcRnqtnfpdhItV1s3F8iS5UBfSNWM39u-WKtHo30Asw9ew?e=YpWpYj)
