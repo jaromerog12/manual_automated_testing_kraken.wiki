@@ -24,6 +24,6 @@
 
 ## Entrega semana 8
 * [Documentación entrega](Documentacion)
-* Video
+* [Video](Video)
 
 
