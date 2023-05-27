@@ -22,4 +22,8 @@
 * [Descripción uso metodologías en herramienta Cypress](Descripción-uso-metodologías-en-herramienta-Cypress)
 * [Escenarios pruebas de generación de datos](Escenarios)
 
+## Entrega semana 8
+* Dcoumentación
+* Video
+
 
