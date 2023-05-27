@@ -23,6 +23,7 @@
 * [Escenarios pruebas de generación de datos](Escenarios)
 
 ## Entrega semana 8
+* [Introduccion](Introduccion)
 * [Documentación entrega](Documentacion)
 * [Video](Video)
 
