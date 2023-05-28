@@ -3,9 +3,12 @@ En el repo se encuentran los resultados de ejecutar kraken y resemble en local, 
 ## Pruebas manuales automatizadas - Rippupet
 
 1. ***Instalar dependencias:*** 
+
 Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***npm install***
-2. ***Ejecutar pruebas:
-***Dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***node index.js***
+
+2. ***Ejecutar pruebas:***
+
+Dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***node index.js***
 
 ## Pruebas E2E - Kraken
 
@@ -13,7 +16,7 @@ Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet
 Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***npm install***
 
 Antes de ejecutar las pruebas E2E se debe tener en cuenta los siguientes items si es primera vez:
-* Crear cuenta en la versión de ghost a probar. [crear cuenta] (http://localhost:2368/ghost/#/setup/one). Las credenciales deben ser configuradas en el archivo ***properties.json*** en las llaves USERNAME Y PASSWORD.
+* Crear cuenta en la versión de ghost a probar. [crear cuenta](http://localhost:2368/ghost/#/setup/one). Las credenciales deben ser configuradas en el archivo ***properties.json*** en las llaves USERNAME Y PASSWORD.
 * Si es primera vez que va a ejecutar las pruebas, debe navegar en la plataforma de ghost y dirigirde a la seción de pages o páginas y por lo menos crear 1.
 
 
