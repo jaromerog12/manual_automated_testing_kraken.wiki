@@ -1,5 +1,18 @@
 En el repo se encuentran los resultados de ejecutar kraken y resemble en local, en esta se realizan pruebas e2e y VRT. para visualizarlas solo se debe dirigir a la ruta ***week_8/resemble/results/2023-05-27T15.47.45.853Z/*** y ejecutar el archivo ***report.html***
 
+
+Antes de ejecutar las pruebas por primera vez en cualquier versión de ghost, se deben tener en cuenta las siguientes consideraciones:
+
+* Correr contenedor de ghost:
+ - ***Ghost 3.41.1:*** <code>docker run -d -e url=http://localhost:2368 -p 2368:2368 --name ghost_3.41.1 ghost:3.41.1</code>
+ - ***Ghost 3.41.2:*** <code>docker run -d -e url=http://localhost:2368 -p 2368:2368 --name ghost_3.41.2 ghost:3.41.2</code>
+Para no complejizar la prueba, solo se debe tener un contenedor ejecutándose.
+
+* [Crear cuenta](http://localhost:2368/ghost/#/setup/one) en la versión de ghost a probar. Las credenciales deben ser configuradas en el archivo ***properties.json*** en las llaves USERNAME Y PASSWORD.
+
+* Navegar en la plataforma de ghost y dirigirde a la seción de [pages o páginas](http://localhost:2368/ghost/#/pages) y por lo menos crear una.
+
+
 ## Pruebas manuales automatizadas - Rippupet
 
 1. ***Instalar dependencias:*** 
@@ -15,10 +28,24 @@ Dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***node index.j
 1. ***Instalar dependencias:***
 Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***npm install***
 
-Antes de ejecutar las pruebas E2E se debe tener en cuenta los siguientes items si es primera vez:
-* Crear cuenta en la versión de ghost a probar. [crear cuenta](http://localhost:2368/ghost/#/setup/one). Las credenciales deben ser configuradas en el archivo ***properties.json*** en las llaves USERNAME Y PASSWORD.
-* Si es primera vez que va a ejecutar las pruebas, debe navegar en la plataforma de ghost y dirigirde a la seción de pages o páginas y por lo menos crear 1.
+2. ***Ejecutar pruebas:***
+<code>* Cada vez que se vaya a lanzar una prueba se deben eliminar todas las subcarpetas del directorio ***week_8/kraken/reports/*** </code>
+
+Dirigirse a la ruta ***week_8/kraken/*** y ejecutar el comando <code>npx kraken-node run>
+
+<pre>Al ejecutar estas pruebas se crearán unas subcarpetas en el directorio ***week_8/kraken/reports***. Hay que tener muy en cuenta la versión de ghost que está bajo pruebas porque a partir de esa información se generarán los insumos para aplicar VRT con resemble.</pre>
+
+3. ***Generar insumos para pruebas VRT con resemble***
+
+Siguiendo en la ruta ***week_8/kraken/*** ejecutar el comando <code>node generate_input_resemble.js</code>. Esta ejecución tomará el reporte generado por kraken y creará una estructura válida para que resemble pueda operar.
+
+##Pruebas VRT - Resemble
+
+1. ***instalar dependencias:***
+
+Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/resemble/*** y ejecutar el comando ***npm install***
+
+1. ***Ejecutar pruebas:***
+Siguiendo en la ruta ***week_8/resemble/***, ejecutar el comando ***node index.js***
 
 
-2. ***Ejecutar pruebas:
-***Dirigirse a la ruta ***week_8/kraken/*** y ejecutar el comando <code>node index.js>
