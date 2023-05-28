@@ -44,7 +44,10 @@ Dirigirse a la ruta ***week_8/kraken/*** y ejecutar el comando <code>npx kraken-
 
 Siguiendo en la ruta ***week_8/kraken/*** ejecutar el comando <code>node generate_input_resemble.js ghost_3_41_1 o node generate_input_resemble.js ghost_3_41_2</code>  dependiendo de la versión de ghost que se encuentre bajo pruebas. Esta ejecución tomará el reporte generado por kraken y creará una estructura válida para que resemble pueda operar.
 
-<pre>Después de realizar las pruebas con una versión, debe implementar los pasos desde el punto 2  de Pruebas E2E - Kraken</pre>
+<pre>Después de realizar las pruebas con una versión, debe implementar los pasos desde el punto 2  
+de Pruebas E2E - Kraken para la nueva versión</pre>
+
+
 ##Pruebas VRT - Resemble
 
 1. ***instalar dependencias:***
