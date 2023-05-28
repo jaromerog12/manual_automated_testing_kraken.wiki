@@ -72,7 +72,7 @@ Dirigirse al directorio ***week_8/resemble/results***, dentro de este encontrar√
 
 ## Pruebas E2E - cypress
 
-En el repo descargado se encuentran 2 carpetas llamadas cypress-3.41.1 y cypress-3.41.2 las cuales se ejecutan de la misma manera como lo indica el siguiente manual.
+En el repo descargado se encuentran 2 carpetas llamadas cypress-3.41.1 y cypress-3.41.2 dentro del folder week8/ las cuales se ejecutan de la misma manera como lo indica el siguiente manual.
 
 [Ejecutar pruebas cypress](https://github.com/jaromerog12/manual_automated_testing_kraken/wiki/Ejecutar-escenarios)
 
