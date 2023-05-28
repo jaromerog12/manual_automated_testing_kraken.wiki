@@ -1,6 +1,6 @@
 ## Version a probar 
 
-Ghost 3.41.1 puerto 2368
+Ghost 3.41.1 y 3.41.2 puerto 2368
 Node version 16
 
 ## Ejecutar escenarios
