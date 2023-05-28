@@ -1,4 +1,5 @@
 ### Escenarios
+La presente lista de escenarios con sus respectivas funcionalidades corresponden a la documentación obtenida de haber realizado pruebas exploratorias manuales y que posteriormente deben ser automatizadas mediante pruebas E2E con cypress.
 
 
 **Login**
