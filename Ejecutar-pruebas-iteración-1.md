@@ -30,10 +30,11 @@ Dirigirse al directorio ***week_8/RIPuppet/results***, dentro de este encontrar[
 ## Pruebas E2E - Kraken
 
 1. ***Instalar dependencias:***
-Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***npm install***
+Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/kraken/*** y ejecutar el comando ***npm install***
 
 2. ***Ejecutar pruebas:***
-<code>* Cada vez que se vaya a lanzar una prueba se deben eliminar todas las subcarpetas del directorio ***week_8/kraken/reports/*** </code>
+
+<code>Cada vez que se vaya a lanzar una prueba se deben eliminar todas las subcarpetas del directorio ***week_8/kraken/reports/*** </code>
 
 Dirigirse a la ruta ***week_8/kraken/*** y ejecutar el comando <code>npx kraken-node run>
 
@@ -41,8 +42,9 @@ Dirigirse a la ruta ***week_8/kraken/*** y ejecutar el comando <code>npx kraken-
 
 3. ***Generar insumos para pruebas VRT con resemble***
 
-Siguiendo en la ruta ***week_8/kraken/*** ejecutar el comando <code>node generate_input_resemble.js</code>. Esta ejecución tomará el reporte generado por kraken y creará una estructura válida para que resemble pueda operar.
+Siguiendo en la ruta ***week_8/kraken/*** ejecutar el comando <code>node generate_input_resemble.js ghost_3_41_1 o node generate_input_resemble.js ghost_3_41_2</code>  dependiendo de la versión de ghost que se encuentre bajo pruebas. Esta ejecución tomará el reporte generado por kraken y creará una estructura válida para que resemble pueda operar.
 
+<pre>Después de realizar las pruebas con una versión, debe implementar los pasos desde el punto 2  de Pruebas E2E - Kraken</pre>
 ##Pruebas VRT - Resemble
 
 1. ***instalar dependencias:***
