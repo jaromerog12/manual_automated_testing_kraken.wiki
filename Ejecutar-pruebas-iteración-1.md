@@ -45,7 +45,7 @@ Siguiendo en la ruta ***week_8/kraken/*** ejecutar el comando <code>node generat
 
 Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/resemble/*** y ejecutar el comando ***npm install***
 
-1. ***Ejecutar pruebas:***
+2. ***Ejecutar pruebas:***
 Siguiendo en la ruta ***week_8/resemble/***, ejecutar el comando ***node index.js***
 
 
