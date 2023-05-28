@@ -1,4 +1,4 @@
-<pre>Para llevar este manua a cabalidad se debe descargar el el siguiente repositorio: 
+<pre>Para llevar este manual a cabalidad se debe descargar el el siguiente repositorio: 
 https://github.com/jaromerog12/manual_automated_testing_kraken.git y situarse en la rama master. 
 La entrega para la semana 8 se encuentra en el directorio week_8</pre>
 
