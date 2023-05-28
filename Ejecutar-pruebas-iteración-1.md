@@ -22,6 +22,10 @@ Antes de ejecutar las pruebas por primera vez en cualquier versión de ghost, se
 
 Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***npm install***
 
+2. Editar archivo config.js agregando en la sección de values, usuario y contraseña, respectivamente, al igual que validar el el campo url este correcto
+
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/69f7536b-aa54-4acf-9639-7062407a5520)
+
 2. ***Ejecutar pruebas:***
 
 Dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***node index.js***
