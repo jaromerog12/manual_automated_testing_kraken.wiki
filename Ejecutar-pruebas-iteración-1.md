@@ -24,13 +24,13 @@ Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet
 
 2. Editar archivo config.js agregando en la sección de values, usuario y contraseña, respectivamente, al igual que validar el el campo url este correcto
 
-![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/69f7536b-aa54-4acf-9639-7062407a5520)
+![image](https://github.com/jaromerog12/manual_automated_testing_kraken/assets/123959005/b539de25-b41f-45df-b4b9-07584ec02722)
 
-2. ***Ejecutar pruebas:***
+3. ***Ejecutar pruebas:***
 
 Dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***node index.js***
 
-3. ***Validar pruebas:***
+4. ***Validar pruebas:***
 
 Dirigirse al directorio ***week_8/RIPuppet/results***, dentro de este encontrar[a las subcarpetas de cada una de las pruebas realizadas y dentro de cada una de estas, deberá ejecutar el archivo ***report.html****. Ejemplo de ruta del directorio <code>week_8/RIPuppet/results/2023-05-27T17.23.28.523Z/chromium/report.html</code>
 
