@@ -5,8 +5,9 @@ Antes de ejecutar las pruebas por primera vez en cualquier versión de ghost, se
 
 * Correr contenedor de ghost:
 
- -- ***Ghost 3.41.1:*** <code>docker run -d -e url=http://localhost:2368 -p 2368:2368 --name ghost_3.41.1 ghost:3.41.1</code>
- -- ***Ghost 3.41.2:*** <code>docker run -d -e url=http://localhost:2368 -p 2368:2368 --name ghost_3.41.2 ghost:3.41.2</code>
+  ***Ghost 3.41.1:*** <code>docker run -d -e url=http://localhost:2368 -p 2368:2368 --name ghost_3.41.1 ghost:3.41.1</code>
+
+  ***Ghost 3.41.2:*** <code>docker run -d -e url=http://localhost:2368 -p 2368:2368 --name ghost_3.41.2 ghost:3.41.2</code>
 Para no complejizar la prueba, solo se debe tener un contenedor ejecutándose.
 
 * [Crear cuenta](http://localhost:2368/ghost/#/setup/one) en la versión de ghost a probar. Las credenciales deben ser configuradas en el archivo ***properties.json*** en las llaves USERNAME Y PASSWORD.
