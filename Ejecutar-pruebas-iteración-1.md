@@ -23,6 +23,10 @@ Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet
 
 Dirigirse a la ruta ***week_8/RIPuppet/*** y ejecutar el comando ***node index.js***
 
+3. ***Validar pruebas:***
+
+Dirigirse al directorio ***week_8/RIPuppet/results***, dentro de este encontrar[a las subcarpetas de cada una de las pruebas realizadas y dentro de cada una de estas, deberá ejecutar el archivo ***report.html****. Ejemplo de ruta del directorio <code>week_8/RIPuppet/results/2023-05-27T17.23.28.523Z/chromium/report.html</code>
+
 ## Pruebas E2E - Kraken
 
 1. ***Instalar dependencias:***
@@ -47,5 +51,11 @@ Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/resemble
 
 2. ***Ejecutar pruebas:***
 Siguiendo en la ruta ***week_8/resemble/***, ejecutar el comando ***node index.js***
+
+3. ***Validar pruebas:***
+
+Dirigirse al directorio ***week_8/resemble/results***, dentro de este encontrar[a las subcarpetas de cada una de las pruebas realizadas y dentro de cada una de estas, deberá ejecutar el archivo ***report.html****. Ejemplo de ruta del directorio 
+
+<code>week_8/resemble/results/2023-05-14T18.24.11.175Z/report.html</code>
 
 
