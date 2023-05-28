@@ -1,4 +1,6 @@
-<pre>Para llevar este manua a cabalidad se debe descargar el el siguiente repositorio: https://github.com/jaromerog12/manual_automated_testing_kraken.git y situarse en la rama master. La entrega para la semana 8 se encuentra en el directorio week_8</pre>
+<pre>Para llevar este manua a cabalidad se debe descargar el el siguiente repositorio: 
+https://github.com/jaromerog12/manual_automated_testing_kraken.git y situarse en la rama master. 
+La entrega para la semana 8 se encuentra en el directorio week_8</pre>
 
 En el repo se encuentran los resultados de ejecutar kraken y resemble en local, en esta se realizan pruebas e2e y VRT. para visualizarlas solo se debe dirigir a la ruta ***week_8/resemble/results/2023-05-27T15.47.45.853Z/*** y ejecutar el archivo ***report.html***
 
