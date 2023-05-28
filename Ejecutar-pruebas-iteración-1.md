@@ -48,7 +48,7 @@ Siguiendo en la ruta ***week_8/kraken/*** ejecutar el comando <code>node generat
 de Pruebas E2E - Kraken para la nueva versión</pre>
 
 
-##Pruebas VRT - Resemble
+## Pruebas VRT - Resemble
 
 1. ***instalar dependencias:***
 
