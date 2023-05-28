@@ -33,7 +33,7 @@ Abrir una terminal en la raíz del repo y dirigirse a la ruta ***week_8/RIPuppet
 
 Dirigirse a la ruta ***week_8/kraken/*** y ejecutar el comando <code>npx kraken-node run>
 
-<pre>Al ejecutar estas pruebas se crearán unas subcarpetas en el directorio ***week_8/kraken/reports***. Hay que tener muy en cuenta la versión de ghost que está bajo pruebas porque a partir de esa información se generarán los insumos para aplicar VRT con resemble.</pre>
+<code>Al ejecutar estas pruebas se crearán unas subcarpetas en el directorio ***week_8/kraken/reports***. Hay que tener muy en cuenta la versión de ghost que está bajo pruebas porque a partir de esa información se generarán los insumos para aplicar VRT con resemble.</code>
 
 3. ***Generar insumos para pruebas VRT con resemble***
 
