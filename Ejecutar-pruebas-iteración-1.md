@@ -11,7 +11,7 @@ Antes de ejecutar las pruebas por primera vez en cualquier versión de ghost, se
 
 ***PD: Para no complejizar la prueba con los puertos en correría cada una de las versiones de ghost, solo se debe tener un contenedor ejecutándose.***
 
-* [Crear cuenta](http://localhost:2368/ghost/#/setup/one) en la versión de ghost a probar. Las credenciales deben ser configuradas en el archivo ***properties.json*** en las llaves USERNAME Y PASSWORD.
+* [Crear cuenta](https://github.com/jaromerog12/manual_automated_testing_kraken/wiki/Crear-cuenta-ghost) en la versión de ghost a probar. Las credenciales deben ser configuradas en el archivo ***properties.json*** en las llaves USERNAME Y PASSWORD.
 
 * Navegar en la plataforma de ghost y dirigirde a la seción de [pages o páginas](http://localhost:2368/ghost/#/pages) y por lo menos crear una.
 
