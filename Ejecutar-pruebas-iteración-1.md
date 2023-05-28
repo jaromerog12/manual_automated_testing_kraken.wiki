@@ -62,8 +62,13 @@ Siguiendo en la ruta ***week_8/resemble/***, ejecutar el comando ***node index.j
 
 3. ***Validar pruebas:***
 
-Dirigirse al directorio ***week_8/resemble/results***, dentro de este encontrar[a las subcarpetas de cada una de las pruebas realizadas y dentro de cada una de estas, deberá ejecutar el archivo ***report.html****. Ejemplo de ruta del directorio 
+Dirigirse al directorio ***week_8/resemble/results***, dentro de este encontrará las subcarpetas de cada una de las pruebas realizadas y dentro de cada una de estas, deberá ejecutar el archivo ***report.html****. Ejemplo de ruta del directorio 
 
 <code>week_8/resemble/results/2023-05-14T18.24.11.175Z/report.html</code>
 
+## Pruebas E2E - cypress
+
+En el repo descargado se encuentran 2 carpetas llamadas cypress-3.41.1 y cypress-3.41.2 las cuales se ejecutan de la misma manera como lo indica el siguiente manual.
+
+[Ejecutar pruebas cypress](https://github.com/jaromerog12/manual_automated_testing_kraken/wiki/Ejecutar-escenarios)
 
